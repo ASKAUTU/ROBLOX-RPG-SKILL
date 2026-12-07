@@ -2,9 +2,19 @@
 
 Roblox Studio MCP로 RPG를 만드는 데 쓰는 Codex 스킬 31개를 모았습니다. Roblox 개발 23개, 게임 기획 4개, Blender 제작·검수 4개로 구성됩니다.
 
-## 설치와 사용
+## 한 번에 설치하기
 
-저장소를 내려받아 `skills/` 안에서 필요한 스킬 폴더를 골라 Codex 개인 스킬 디렉터리(`~/.codex/skills/`)에 복사하세요. 예를 들어 `~/.codex/skills/roblox-npc-ai/SKILL.md`가 있으면 폴더 구조가 맞습니다. 같은 이름의 스킬을 이미 사용 중이라면 기존 버전과 비교한 뒤 교체하세요. 새 Codex 세션에서 스킬 이름을 지정해 사용할 수 있습니다.
+[Node.js](https://nodejs.org/) 18 이상과 npm이 설치된 Windows, macOS, Linux에서 터미널을 열고 다음 한 줄을 실행하세요.
+
+```sh
+npx --yes https://github.com/ASKAUTU/ROBLOX-RPG-SKILL/releases/download/v1.0.0/roblox-rpg-skills-1.0.0.tgz
+```
+
+설치 위치는 `~/.codex/skills/`입니다. `CODEX_HOME`을 설정했다면 그 아래의 `skills/`를 사용합니다. 이름이 같은 항목은 건너뛰므로 일부 스킬이 이미 있어도 그대로 실행할 수 있습니다. 완료 메시지에서 설치한 개수와 건너뛴 항목을 확인한 뒤 새 Codex 세션을 여세요.
+
+Windows PowerShell에서 `npx.ps1` 실행이 차단되면 같은 명령의 `npx`를 `npx.cmd`로 바꾸세요. 저장소를 이미 내려받았다면 저장소 폴더에서 `node install.cjs`로도 설치할 수 있습니다.
+
+## 사용 예시
 
 Studio에서 작업하려면 Roblox Studio MCP를 연결하고 플레이스를 연 뒤, “roblox-studio-mcp와 roblox-npc-ai로 마을 NPC가 플레이어를 따라오게 해 줘”처럼 요청하세요. Blender 스킬의 Python 스크립트는 Blender 환경에서 사용합니다.
 

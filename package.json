@@ -1,0 +1,14 @@
+{
+  "name": "roblox-rpg-skills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Install 31 Roblox RPG development skills for Codex",
+  "license": "SEE LICENSE IN licenses/",
+  "bin": {
+    "roblox-rpg-skills": "install.cjs"
+  },
+  "files": ["install.cjs", "skills/", "licenses/"],
+  "engines": {
+    "node": ">=18"
+  }
+}
