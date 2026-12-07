@@ -2,6 +2,16 @@
 
 Roblox Studio MCP로 RPG를 만드는 데 쓰는 Codex 스킬 31개를 모았습니다. Roblox 개발 23개, 게임 기획 4개, Blender 제작·검수 4개로 구성됩니다.
 
+## Codex 채팅에서 설치하기
+
+아래 한 줄을 Codex 채팅에 붙여넣으세요.
+
+> https://github.com/ASKAUTU/ROBLOX-RPG-SKILL 설치해줘
+
+이 저장소의 기본 설치 단위는 **스킬 31개 전체**입니다. Codex는 아래의 v1.0.0 설치 명령을 실행해 사용자 스킬 폴더에 설치합니다. 같은 이름의 스킬은 보존합니다. 설치가 끝나면 새 Codex 세션을 여세요.
+
+설치를 처리하는 Codex는 [설치 절차](./AGENTS.md)를 참고할 수 있습니다.
+
 ## 한 번에 설치하기
 
 [Node.js](https://nodejs.org/) 18 이상과 npm이 설치된 Windows, macOS, Linux에서 터미널을 열고 다음 한 줄을 실행하세요.
