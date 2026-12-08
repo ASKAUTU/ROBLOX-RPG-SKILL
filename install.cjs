@@ -33,9 +33,12 @@ function install() {
       }
       const staged = path.join(staging, name);
       fs.cpSync(path.join(source, name), staged, { recursive: true });
-      const notices = path.join(__dirname, 'licenses', licenseDirectory(name));
-      for (const file of fs.readdirSync(notices)) {
-        fs.copyFileSync(path.join(notices, file), path.join(staged, file), fs.constants.COPYFILE_EXCL);
+      // Skills with an upstream LICENSE also carry any applicable notices in their own folder.
+      if (!exists(path.join(staged, 'LICENSE'))) {
+        const notices = path.join(__dirname, 'licenses', licenseDirectory(name));
+        for (const file of fs.readdirSync(notices)) {
+          fs.copyFileSync(path.join(notices, file), path.join(staged, file), fs.constants.COPYFILE_EXCL);
+        }
       }
       try {
         fs.renameSync(staged, target);
